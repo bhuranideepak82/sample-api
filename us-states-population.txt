@@ -1,0 +1,55 @@
+State / district                  Population
+--------------------------------------------------
+Alabama                           5,100,000
+Alaska                              733,000
+Arizona                           7,400,000
+Arkansas                          3,000,000
+California                       39,000,000
+Colorado                          5,900,000
+Connecticut                       3,600,000
+Delaware                          1,000,000
+District of Columbia                672,000
+Florida                          22,600,000
+Georgia                          11,000,000
+Hawaii                            1,400,000
+Idaho                             1,900,000
+Illinois                         12,500,000
+Indiana                           6,800,000
+Iowa                              3,200,000
+Kansas                            2,900,000
+Kentucky                          4,500,000
+Louisiana                         4,600,000
+Maine                             1,400,000
+Maryland                          6,200,000
+Massachusetts                     7,000,000
+Michigan                         10,000,000
+Minnesota                         5,700,000
+Mississippi                       2,900,000
+Missouri                          6,200,000
+Montana                           1,100,000
+Nebraska                          2,000,000
+Nevada                            3,200,000
+New Hampshire                     1,400,000
+New Jersey                        9,300,000
+New Mexico                        2,100,000
+New York                         19,500,000
+North Carolina                   10,800,000
+North Dakota                        780,000
+Ohio                             11,800,000
+Oklahoma                          4,000,000
+Oregon                            4,200,000
+Pennsylvania                     13,000,000
+Rhode Island                      1,100,000
+South Carolina                    5,300,000
+South Dakota                        919,000
+Tennessee                         7,000,000
+Texas                            30,500,000
+Utah                              3,400,000
+Vermont                             647,000
+Virginia                          8,600,000
+Washington                        7,800,000
+West Virginia                     1,800,000
+Wisconsin                         5,900,000
+Wyoming                             584,000
+
+Note: Figures are rounded recent estimates for sample data only.
